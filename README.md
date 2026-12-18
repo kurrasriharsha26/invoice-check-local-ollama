@@ -26,6 +26,8 @@ streamlit run app.py
 ```
 
 Open the local URL printed by Streamlit, usually http://localhost:8501.
+Check here :
+Demo Video: https://drive.google.com/file/d/1DMBfBXSdrmrvNZ3fmdBDSdLNAxjyW2jV/view?usp=sharing
 
 ## Notes
 - Text-based PDFs can be read without Tesseract.
